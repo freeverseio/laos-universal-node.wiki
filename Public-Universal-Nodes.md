@@ -5,8 +5,3 @@ The universal nodes can be used as if they were a traditional node for each bloc
 ## Dev uNode JSON-RPC
 - Polygon Mumbai: https://polygon-mumbai.unode.gorengine.com/
 - Polygon Mainnet: https://polygon-mainnet.unode.gorengine.com/
-
-## Staging uNode JSON-RPC
-- Polygon Mumbai: https://polygon-mumbai.staging.unode.gorengine.com
-- Polygon Mainnet: https://polygon-mainnet.staging.unode.gorengine.com
-- Ethereum Mainnet: https://ethereum.staging.unode.gorengine.com
